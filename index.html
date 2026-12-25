@@ -1,0 +1,132 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#102d33">
+<meta name="description" content="Официальный сайт Инны Вальтер. Афиша концертов, билеты, фото и видео, контакты.">
+<title>Инна Вальтер — официальный сайт</title>
+<link rel="icon" href="./favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="aura-v5.css">
+<link rel="preload" href="./hero-portrait-v2.png" as="image" fetchpriority="high">
+<link rel="preload" href="./studio-continuation.png" as="image">
+<script src="aura-v4.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">К содержанию</a>
+<header class="header" id="header">
+  <div class="nav-shell">
+    <a class="wordmark" href="#home" aria-label="Инна Вальтер — главная"><span>ИННА</span><span>ВАЛЬТЕР</span></a>
+    <nav id="nav" aria-label="Основное меню"><a href="#tour">Афиша</a><a href="#bio">Об Инне</a><a href="#media">Фото и видео</a><a href="#contacts">Контакты</a></nav>
+    <a class="nav-ticket" href="#tour">Билеты <span aria-hidden="true"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 16 16" stroke="currentColor" fill="none" stroke-width="1.5"><path d="M3 13 13 3M3 3h10v10"/></svg></span></a>
+    <button class="menu-toggle" aria-label="Открыть меню" aria-expanded="false" aria-controls="nav"><span></span><span></span></button>
+  </div>
+  <div class="scroll-progress" aria-hidden="true"></div>
+</header>
+<main id="main">
+<section class="hero" id="home">
+  <div class="studio" aria-hidden="true"></div>
+  <figure class="hero-photo"><img src="./hero-portrait-v2.png" onerror="this.onerror=null;this.src='./inna-original.webp'" alt="Инна Вальтер в чёрном концертном костюме" fetchpriority="high" width="1082" height="1454"></figure>
+  <div class="hero-shade" aria-hidden="true"></div>
+  <canvas class="spark-field" data-sparks="hero" aria-hidden="true"></canvas>
+  <canvas id="wave" aria-hidden="true"></canvas><div class="hero-inner wrap">
+    <div class="hero-copy">
+      <div class="hero-meta intro"><span class="live"></span> Концертный тур 2027</div>
+      <h1><i>Инна</i> <span>Вальтер</span></h1>
+      
+      <a class="action gold intro" href="#tour">Выбрать концерт <span class="arrow" aria-hidden="true"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 16 16" stroke="currentColor" fill="none" stroke-width="1.5"><path d="M3 13 13 3M3 3h10v10"/></svg></span></a>
+    </div>
+    <div class="hero-bottom">
+      <a class="hero-pass intro" id="next-show" href="https://iframeab-pre11381.intickets.ru/seance/73267174/" target="_blank" rel="noopener noreferrer">
+        <div class="pass-date"><strong class="next-day">20</strong><span class="next-month">января 2027</span></div>
+        <div class="pass-info"><small class="next-label">Ближайший концерт</small><strong class="next-city">Смоленск</strong><span class="next-venue">КДЦ «Губернский»</span></div>
+        <span class="pass-arrow" aria-hidden="true"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 16 16" stroke="currentColor" fill="none" stroke-width="1.5"><path d="M3 13 13 3M3 3h10v10"/></svg></span>
+      </a>
+      <div class="social"><a href="https://vk.ru/innawalter21_official" target="_blank" rel="noopener noreferrer">ВКонтакте</a><a href="https://youtube.com/@innawalter21official" target="_blank" rel="noopener noreferrer">YouTube</a></div>
+      <a class="scroll-down" href="#tour"><span>Афиша концертов</span><span aria-hidden="true"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 16 16" stroke="currentColor" fill="none" stroke-width="1.5"><path d="M8 1v13M2 8l6 6 6-6"/></svg></span></a>
+    </div>
+  </div>
+</section>
+<section class="tour" id="tour">
+  <div class="wrap">
+    <div class="tour-heading">
+      <div class="heading-wrap"><p class="kicker reveal">Большой концертный тур</p><h2 class="heading reveal">Афиша</h2></div>
+      <div class="tour-note reveal"><span class="year">2027</span><p>Все концерты Инны Вальтер. Найдите свой город и выберите билет.</p></div>
+    </div>
+    <div class="tour-layout">
+      <aside class="tour-tools reveal">
+        <h3>Ваша афиша</h3>
+        <label class="search"><span class="search-icon" aria-hidden="true"></span><input id="city-search" type="search" placeholder="Найти город" aria-label="Найти город" autocomplete="off"></label>
+        <div class="months" aria-label="Выбрать месяц">
+          <button type="button" class="selected" data-month="all" aria-pressed="true">Все даты <span>11</span></button>
+          <button type="button" data-month="01" aria-pressed="false">Январь <span>4</span></button>
+          <button type="button" data-month="02" aria-pressed="false">Февраль <span>4</span></button>
+          <button type="button" data-month="03" aria-pressed="false">Март <span>3</span></button>
+        </div>
+        <p class="result-count" aria-live="polite">11 концертов</p>
+        <a class="official-link" href="https://innawalter.ru/#buy" target="_blank" rel="noopener noreferrer">Актуальная афиша <span aria-hidden="true"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 16 16" stroke="currentColor" fill="none" stroke-width="1.5"><path d="M3 13 13 3M3 3h10v10"/></svg></span></a>
+      </aside>
+      <div class="schedule" id="tour-list">
+        <section class="month-group" data-group="01"><div class="month-heading"><h3>Январь</h3><span>2027</span></div><div class="month-events">
+<article class="event" data-month="01" data-city="Смоленск" data-date="2027-01-20" data-venue="КДЦ «Губернский»"><div class="event-date"><strong>20</strong><span>января</span></div><div class="event-names"><h4>Смоленск</h4><p>КДЦ «Губернский»</p></div><a class="event-ticket" href="https://iframeab-pre11381.intickets.ru/seance/73267174/" target="_blank" rel="noopener noreferrer" aria-label="Купить билеты: Смоленск, 20 января">Купить билет <span aria-hidden="true"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 16 16" stroke="currentColor" fill="none" stroke-width="1.5"><path d="M3 13 13 3M3 3h10v10"/></svg></span></a></article>
+<article class="event" data-month="01" data-city="Гомель" data-date="2027-01-21" data-venue="ОКЦ «Гомель»"><div class="event-date"><strong>21</strong><span>января</span></div><div class="event-names"><h4>Гомель</h4><p>ОКЦ «Гомель»</p></div><a class="event-ticket" href="https://ticketpro.by/ru/event/koncert-inny-valter-21-yanvarya-2027" target="_blank" rel="noopener noreferrer" aria-label="Купить билеты: Гомель, 21 января">Купить билет <span aria-hidden="true"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 16 16" stroke="currentColor" fill="none" stroke-width="1.5"><path d="M3 13 13 3M3 3h10v10"/></svg></span></a></article>
+<article class="event" data-month="01" data-city="Минск" data-date="2027-01-22" data-venue="Центральный дом офицеров"><div class="event-date"><strong>22</strong><span>января</span></div><div class="event-names"><h4>Минск</h4><p>Центральный дом офицеров</p></div><a class="event-ticket" href="https://ticketpro.by/ru/event/bilety-na-inna-valter-22-yanvarya-2027" target="_blank" rel="noopener noreferrer" aria-label="Купить билеты: Минск, 22 января">Купить билет <span aria-hidden="true"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 16 16" stroke="currentColor" fill="none" stroke-width="1.5"><path d="M3 13 13 3M3 3h10v10"/></svg></span></a></article>
+<article class="event" data-month="01" data-city="Гродно" data-date="2027-01-23" data-venue="Гродненская областная филармония"><div class="event-date"><strong>23</strong><span>января</span></div><div class="event-names"><h4>Гродно</h4><p>Гродненская областная филармония</p></div><a class="event-ticket" href="https://ticketpro.by/ru/event/inna-valter-23-yanvarya-2027" target="_blank" rel="noopener noreferrer" aria-label="Купить билеты: Гродно, 23 января">Купить билет <span aria-hidden="true"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 16 16" stroke="currentColor" fill="none" stroke-width="1.5"><path d="M3 13 13 3M3 3h10v10"/></svg></span></a></article>
+</div></section>
+<section class="month-group" data-group="02"><div class="month-heading"><h3>Февраль</h3><span>2027</span></div><div class="month-events">
+<article class="event" data-month="02" data-city="Благовещенск" data-date="2027-02-11" data-venue="ОКЦ"><div class="event-date"><strong>11</strong><span>февраля</span></div><div class="event-names"><h4>Благовещенск</h4><p>ОКЦ</p></div><a class="event-ticket" href="https://quicktickets.ru/blagoveschensk-ka-nastroenie/s488" target="_blank" rel="noopener noreferrer" aria-label="Купить билеты: Благовещенск, 11 февраля">Купить билет <span aria-hidden="true"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 16 16" stroke="currentColor" fill="none" stroke-width="1.5"><path d="M3 13 13 3M3 3h10v10"/></svg></span></a></article>
+<article class="event" data-month="02" data-city="Владивосток" data-date="2027-02-13" data-venue="Концерт холл"><div class="event-date"><strong>13</strong><span>февраля</span></div><div class="event-names"><h4>Владивосток</h4><p>Концерт холл</p></div><a class="event-ticket" href="https://www.vl.ru/afisha/vladivostok/event/255703" target="_blank" rel="noopener noreferrer" aria-label="Купить билеты: Владивосток, 13 февраля">Купить билет <span aria-hidden="true"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 16 16" stroke="currentColor" fill="none" stroke-width="1.5"><path d="M3 13 13 3M3 3h10v10"/></svg></span></a></article>
+<article class="event" data-month="02" data-city="Хабаровск" data-date="2027-02-14" data-venue="Городской дворец культуры"><div class="event-date"><strong>14</strong><span>февраля</span></div><div class="event-names"><h4>Хабаровск</h4><p>Городской дворец культуры</p></div><a class="event-ticket" href="https://www.dvhab.ru/afisha/khabarovsk/event/255822" target="_blank" rel="noopener noreferrer" aria-label="Купить билеты: Хабаровск, 14 февраля">Купить билет <span aria-hidden="true"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 16 16" stroke="currentColor" fill="none" stroke-width="1.5"><path d="M3 13 13 3M3 3h10v10"/></svg></span></a></article>
+<article class="event" data-month="02" data-city="Комсомольск-на-Амуре" data-date="2027-02-15" data-venue="ДК"><div class="event-date"><strong>15</strong><span>февраля</span></div><div class="event-names"><h4>Комсомольск-на-Амуре</h4><p>ДК</p></div><a class="event-ticket" href="https://www.dvhab.ru/afisha/komsomolsk/event/255823" target="_blank" rel="noopener noreferrer" aria-label="Купить билеты: Комсомольск-на-Амуре, 15 февраля">Купить билет <span aria-hidden="true"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 16 16" stroke="currentColor" fill="none" stroke-width="1.5"><path d="M3 13 13 3M3 3h10v10"/></svg></span></a></article>
+</div></section>
+<section class="month-group" data-group="03"><div class="month-heading"><h3>Март</h3><span>2027</span></div><div class="month-events">
+<article class="event" data-month="03" data-city="Северодвинск" data-date="2027-03-05" data-venue="ЦКиОМ"><div class="event-date"><strong>05</strong><span>марта</span></div><div class="event-names"><h4>Северодвинск</h4><p>ЦКиОМ</p></div><a class="event-ticket" href="https://afisha29.intickets.ru/seance/78736426/" target="_blank" rel="noopener noreferrer" aria-label="Купить билеты: Северодвинск, 05 марта">Купить билет <span aria-hidden="true"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 16 16" stroke="currentColor" fill="none" stroke-width="1.5"><path d="M3 13 13 3M3 3h10v10"/></svg></span></a></article>
+<article class="event" data-month="03" data-city="Архангельск" data-date="2027-03-06" data-venue="АГКЦ"><div class="event-date"><strong>06</strong><span>марта</span></div><div class="event-names"><h4>Архангельск</h4><p>АГКЦ</p></div><a class="event-ticket" href="https://afisha29.intickets.ru/seance/78736436" target="_blank" rel="noopener noreferrer" aria-label="Купить билеты: Архангельск, 06 марта">Купить билет <span aria-hidden="true"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 16 16" stroke="currentColor" fill="none" stroke-width="1.5"><path d="M3 13 13 3M3 3h10v10"/></svg></span></a></article>
+<article class="event" data-month="03" data-city="Обнинск" data-date="2027-03-20" data-venue="Городской дворец культуры"><div class="event-date"><strong>20</strong><span>марта</span></div><div class="event-names"><h4>Обнинск</h4><p>Городской дворец культуры</p></div><a class="event-ticket" href="https://iframeab-pre11381.intickets.ru/seance/73266108/" target="_blank" rel="noopener noreferrer" aria-label="Купить билеты: Обнинск, 20 марта">Купить билет <span aria-hidden="true"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 16 16" stroke="currentColor" fill="none" stroke-width="1.5"><path d="M3 13 13 3M3 3h10v10"/></svg></span></a></article>
+</div></section>
+        <p id="empty" class="empty" hidden>Концерты не найдены. Попробуйте выбрать другой месяц или город.</p>
+      </div>
+    </div>
+    <p class="ticket-note">Наличие мест и даты уточняйте у организаторов.</p>
+  </div>
+</section>
+<section id="bio" class="bio">
+  <canvas class="spark-field" data-sparks="edge" aria-hidden="true"></canvas>
+  <div class="wrap">
+    <div class="bio-head reveal"><h2 class="heading">Об Инне</h2></div>
+    <div class="bio-spread">
+      <div class="bio-image image-reveal"><img src="./about.png" alt="Портрет Инны Вальтер" loading="eager" width="1512" height="1373"></div>
+      <div class="bio-panel reveal">
+        <h3>Инна Вальтер</h3>
+        <p class="lead">Автор-исполнитель, композитор и режиссёр.</p>
+        <p>Инна родилась в Карасуке Новосибирской области. С детства выступала, окончила музыкальную школу, самостоятельно освоила гитару и получила образование в Алтайском государственном институте культуры.</p>
+        <p>В 2015 году выпустила дебютный альбом «Лети». Известность принесла песня «Дымом лечилась». За ней последовали «С ним на дно», «Женская интуиция» и другие композиции.</p>
+        <a class="action border" href="https://vk.ru/innawalter21_official" target="_blank" rel="noopener noreferrer">Официальное сообщество <span class="arrow" aria-hidden="true"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 16 16" stroke="currentColor" fill="none" stroke-width="1.5"><path d="M3 13 13 3M3 3h10v10"/></svg></span></a>
+      </div>
+    </div>
+  </div>
+</section>
+<section id="media" class="media">
+  <div class="wrap">
+    <div class="media-head"><div class="heading-wrap"><h2 class="heading reveal">Фото и видео</h2></div><a class="inline-link reveal" href="https://innawalter.ru/#report" target="_blank" rel="noopener noreferrer">Все отчёты <span aria-hidden="true"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 16 16" stroke="currentColor" fill="none" stroke-width="1.5"><path d="M3 13 13 3M3 3h10v10"/></svg></span></a></div>
+    <div class="media-panels">
+      <a class="media-tile image-reveal" href="https://innawalter.ru/#report" target="_blank" rel="noopener noreferrer"><img src="./inna-original.webp" alt="Инна Вальтер на фотосъёмке" loading="eager" width="1524" height="2048"><div class="tile-content"><div><p>Фото и видео</p><h3>Концертные<br>отчёты</h3></div><span class="tile-arrow" aria-hidden="true"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 16 16" stroke="currentColor" fill="none" stroke-width="1.5"><path d="M3 13 13 3M3 3h10v10"/></svg></span></div></a>
+      <a class="media-tile image-reveal" href="https://vk.ru/innawalter21_official" target="_blank" rel="noopener noreferrer"><img src="./portrait.jpg" alt="Инна Вальтер в чёрном платье" loading="eager" width="1680" height="2240"><div class="tile-content"><div><p>Фото и новости</p><h3>ВКонтакте</h3></div><span class="tile-arrow" aria-hidden="true"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 16 16" stroke="currentColor" fill="none" stroke-width="1.5"><path d="M3 13 13 3M3 3h10v10"/></svg></span></div></a>
+    </div>
+    <a class="channel reveal" href="https://youtube.com/@innawalter21official" target="_blank" rel="noopener noreferrer"><div class="play-icon" aria-hidden="true"><span></span></div><div><p>Официальный канал</p><h3>Инна Вальтер на YouTube</h3></div><span class="channel-arrow" aria-hidden="true"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 16 16" stroke="currentColor" fill="none" stroke-width="1.5"><path d="M3 13 13 3M3 3h10v10"/></svg></span></a>
+  </div>
+</section>
+<section id="contacts" class="contact">
+  <canvas class="spark-field" data-sparks="edge" aria-hidden="true"></canvas>
+  <div class="wrap">
+    <div class="director-layout"><div class="details"><div class="contact-head"><h2 class="heading reveal">Контакты</h2></div>
+    <div class="contact-grid">
+      <div class="contact-card reveal"><p>Директор</p><a class="number" href="tel:+79118211819">7 (911) 821-18-19</a><div class="messengers"><a href="https://t.me/+79118211819" target="_blank" rel="noopener noreferrer" aria-label="Telegram" title="Telegram"><svg viewBox="0 0 100 100" aria-hidden="true"><circle cx="50" cy="50" r="50" fill="#28afea"/><path d="M30 55 37 74Q38 76 41 74L51 64 68 31Z" fill="#cbd8df"/><path d="m38 75 2-15 13 3-12 11z" fill="#aabecb"/><path fill="white" d="M18 47 71 25Q76 23 75 29L65 75Q64 79 60 77L40 60 64 37Q66 34 63 35L30 55 18 52Q12 50 18 47Z"/></svg></a><a href="https://wa.me/79118211819" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp" title="WhatsApp"><svg viewBox="0 0 100 100" aria-hidden="true"><path fill="#32bb4d" d="M13 75A47 47 0 1 1 27 91L3 98Z"/><path fill="white" d="M32 24Q35 23 37 27L42 39Q43 41 40 44L37 48Q43 60 56 65L62 58Q63 56 66 58L78 64Q80 66 78 71Q75 79 64 79Q46 76 32 61Q17 44 24 31Q27 25 32 24Z"/></svg></a></div></div>
+      <div class="contact-card reveal"><p>Песни и демо-материалы</p><a class="email" href="mailto:mamzin.walter5423@mail.ru">mamzin.walter5423@mail.ru</a></div>
+    </div>
+    </div><div class="seated" aria-hidden="true"><img src="./inna-seated.png" alt="" width="2400" height="1350"></div></div><footer><a class="wordmark" href="#home" aria-label="На главную"><span>ИННА</span><span>ВАЛЬТЕР</span></a><span>© Инна Вальтер, 2026</span><a href="https://innawalter.ru/policy" target="_blank" rel="noopener noreferrer">Политика конфиденциальности</a><a class="back" href="#home">Наверх <span aria-hidden="true"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 16 16" stroke="currentColor" fill="none" stroke-width="1.5"><path d="M8 15V2M2 8l6-6 6 6"/></svg></span></a></footer>
+  </div>
+</section>
+</main>
+</body>
+</html>
